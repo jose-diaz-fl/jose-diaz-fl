@@ -10,4 +10,4 @@ I lead OptFin.org and its OR-Lab research program, with a focus on Operations Re
 - Truck + drone optimization — clean baseline models first, with restrictive assumptions and claim boundaries documented explicitly.
 - Exact optimization — shortest paths, branch-and-bound, cutting planes and small-instance certification.
 
-Public software and research evidence are released with version, commit, test and citation traceability. Private PMA data, private articles and operational credentials are never published.
+Public software and research evidence are released with version, commit, test and citation traceability.
