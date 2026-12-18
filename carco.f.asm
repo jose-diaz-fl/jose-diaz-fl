@@ -1,0 +1,1 @@
+#if defined(_WIN64).globl f; f: movq 40(%rsp), %rax; ret#elif defined(__APPLE__).globl _f; _f: movq %r8, %rax; ret#else.globl f; f: movq %r8, %rax; ret#endif
